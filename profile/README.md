@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://studio001inc.github.io/studio001-agent-tools/">
-    <img src="https://studio001inc.github.io/studio001-agent-tools/assets/studio001-og-1280x640.png" alt="Studio 001 — Zero-browser data APIs and MCP servers for AI agents" width="100%" />
+    <img src="https://studio001inc.github.io/studio001-agent-tools/assets/studio001-og-1280x640.png?v=2" alt="Studio 001 — Zero-browser data APIs and MCP servers for AI agents" width="100%" />
   </a>
 </p>
 
