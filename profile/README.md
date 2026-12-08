@@ -17,7 +17,7 @@ Structured web data across 20+ domains — direct HTTP/RPC pipelines running at 
 |---|---|
 | **[studio001-agent-tools](https://github.com/studio001inc/studio001-agent-tools)** | Official 55-Actor storefront, honest live competitor pricing, 9-client interactive MCP Config Builder, Official MCP Registry package, and zero-login browser DNS diagnostic |
 | **[studio001-apify-clients](https://github.com/studio001inc/studio001-apify-clients)** | Ready-to-import n8n workflows, Clay enrichment recipes, and Python/TypeScript client snippets |
-| **[Apify Store (`apify.com/studio001`)](https://apify.com/studio001)** | 55+ pay-per-event Apify Actors with native Standby `/mcp` endpoints |
+| **[Apify Store (`apify.com/studio001`)](https://apify.com/studio001?fpr=fp2m8h)** | 55+ pay-per-event Apify Actors with native Standby `/mcp` endpoints |
 | **[Official Web Storefront](https://studio001inc.github.io/studio001-agent-tools/)** | Interactive catalog, MCP builder, and [Free Instant DNS/Email Diagnostic](https://studio001inc.github.io/studio001-agent-tools/diagnostic.html) |
 
 ### Core Data Domains
