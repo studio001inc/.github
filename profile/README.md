@@ -1,36 +1,50 @@
 <p align="center">
-  <a href="https://studio001inc.github.io/studio001-agent-tools/">
-    <img src="https://studio001inc.github.io/studio001-agent-tools/assets/studio001-og-1280x640.png?v=2" alt="Studio 001 — Zero-browser data APIs and MCP servers for AI agents" width="100%" />
+  <a href="https://studio001.dev/">
+    <img src="https://studio001.dev/assets/studio001-og-1280x640.png?v=2" alt="Studio 001: zero-browser data APIs and MCP servers for AI agents" width="100%" />
   </a>
 </p>
 
 # Studio 001
 
-**Zero-browser data APIs and native Standby MCP servers for AI agents.**
-Structured web data across 20+ domains — direct HTTP/RPC pipelines running at 256MB RAM, pay per delivered item with hard USD spend caps (`maxTotalChargeUsd`), and `$0` charge on empty matches or errors.
+**Zero-browser data APIs for AI agents, on the Apify Store and open MCP endpoints.**
+Structured web data from direct HTTP and RPC calls. Pay per delivered item, cap spend in USD with `maxTotalChargeUsd`, and pay no item charge for empty matches or errors.
 
 ---
 
-### Core Infrastructure & Open-Source Repositories
+### Where to use it
 
-| Repository / Surface | Description |
+| Surface | What it is |
 |---|---|
-| **[studio001-agent-tools](https://github.com/studio001inc/studio001-agent-tools)** | Official 55-Actor storefront, honest live competitor pricing, 9-client interactive MCP Config Builder, Official MCP Registry package, and zero-login browser DNS diagnostic |
-| **[studio001-apify-clients](https://github.com/studio001inc/studio001-apify-clients)** | Ready-to-import n8n workflows, Clay enrichment recipes, and Python/TypeScript client snippets |
-| **[Apify Store (`apify.com/studio001`)](https://apify.com/studio001?fpr=fp2m8h)** | 55+ pay-per-event Apify Actors with native Standby `/mcp` endpoints |
-| **[Official Web Storefront](https://studio001inc.github.io/studio001-agent-tools/)** | Interactive catalog, MCP builder, and [Free Instant DNS/Email Diagnostic](https://studio001inc.github.io/studio001-agent-tools/diagnostic.html) |
+| **[Apify Store (`apify.com/studio001`)](https://apify.com/studio001?fpr=fp2m8h)** | Every public Studio 001 Actor with live pay-per-event pricing. Each one also works in MCP clients through Apify's MCP server (`mcp.apify.com`). |
+| **[studio001.dev](https://studio001.dev/)** | Catalog, live price comparison with other Apify Store Actors, MCP and API config builder, and a [free DNS and email diagnostic](https://studio001.dev/diagnostic.html) |
+| **[studio001-agent-tools](https://github.com/studio001inc/studio001-agent-tools)** | Source of studio001.dev, the open MCP endpoint below and the Official MCP Registry package `dev.studio001/agent-tools` |
+| **[studio001-apify-clients](https://github.com/studio001inc/studio001-apify-clients)** | n8n workflows, Clay enrichment recipes, and Python/TypeScript client snippets |
 
-### Core Data Domains
+### Open MCP endpoints
 
-- **E-Commerce & Social Commerce:** TikTok Shop US (Products, Best Sellers, Seller Stores), Shopify App Store, Coupang, Olive Young, Musinsa, Chrome / Apple / Google Play Stores
-- **B2B Lead & Hiring Intelligence:** B2B Email SMTP/MX Verifier, Tech Stack / WHOIS / `llms.txt`, Y Combinator Startups, Greenhouse / Lever / Ashby / Workday / SmartRecruiters ATS, Remote & Korea Jobs
-- **Finance, Filings & Crypto:** SEC EDGAR & Form 4, Korean FSS DART, World Bank Macro, US Federal Register & Contracts, Polymarket, DefiLlama, DexScreener, GeckoTerminal
-- **DevTools & Research RAG:** OSV CVEs, npm / PyPI / crates.io / NuGet / Docker Hub / VS Code / WordPress, GitHub Trending, Hugging Face, PubMed / arXiv, Crossref, Google Patents, Substack, YouTube & Reels
+Tool lists load without a token. Actor runs use your own Apify token (`Authorization: Bearer <APIFY_TOKEN>`).
 
-### Vertical Data SaaS
+| Endpoint | Covers | Source |
+|---|---|---|
+| `https://agent-tools.studio001.dev/mcp` | Every public Studio 001 Actor | [studio001-agent-tools](https://github.com/studio001inc/studio001-agent-tools) |
+| `https://tiktok-shop-us-mcp.studio001.dev/mcp` | TikTok Shop US products, best sellers and seller stores | [tiktok-shop-us-mcp](https://github.com/studio001inc/tiktok-shop-us-mcp) |
+| `https://shopify-app-store-mcp.studio001.dev/mcp` | Shopify App Store apps, pricing plans and reviews | [shopify-app-store-mcp](https://github.com/studio001inc/shopify-app-store-mcp) |
+| `https://coupang-korea-mcp.studio001.dev/mcp` | Coupang Korea search and product details | [coupang-korea-mcp](https://github.com/studio001inc/coupang-korea-mcp) |
+| `https://oliveyoung-kbeauty-mcp.studio001.dev/mcp` | Olive Young Korea and Global K-beauty products | [oliveyoung-kbeauty-mcp](https://github.com/studio001inc/oliveyoung-kbeauty-mcp) |
 
-- **[Elsinore](https://elsinore.app)** (*by STUDIO 001*) — Competitor store monitoring and launch alerts for US TikTok Shop brands.
+### Data domains
+
+- **E-commerce:** TikTok Shop US (products, best sellers, seller stores), Shopify (App Store, store products), Coupang, Olive Young, Musinsa, Chrome Web Store, Apple App Store, Google Play
+- **Korea local, content and jobs:** Naver Place search and reviews, Naver Blog and Cafe, Saramin and Wanted jobs
+- **B2B leads and hiring:** email validation (MX, SPF, DMARC), tech stack and WHOIS, `llms.txt` and AI bot audit, Similarweb traffic, Greenhouse / Lever / Ashby / Workday / SmartRecruiters / Workable jobs, remote job boards
+- **Travel, real estate and reviews:** Google Hotels, Google Flights, Booking.com reviews, Trustpilot reviews, Zillow
+- **Search, ads and AI visibility:** Google Trends, keyword autocomplete (Google, YouTube, Amazon, DuckDuckGo), Google Ads Transparency, brand citations in AI Overviews, Perplexity, ChatGPT and Gemini, Google Patents
+- **Video and newsletters:** YouTube transcripts and channel search, Instagram Reels transcripts, Substack
+
+### Vertical data SaaS
+
+- **[Elsinore](https://elsinore.app)** (*by STUDIO 001*): competitor store monitoring and launch alerts for US TikTok Shop brands.
 
 ---
 
-<sub>Contact: `hello@studio001.co.kr` · `studio001.kr@gmail.com` · [studio001.co.kr](https://studio001.co.kr)</sub>
+<sub>Contact: `hello@studio001.co.kr`, `studio001.kr@gmail.com`, [studio001.co.kr](https://studio001.co.kr)</sub>
