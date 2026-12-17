@@ -1,6 +1,9 @@
 <p align="center">
   <a href="https://studio001.dev/">
-    <img src="https://studio001.dev/assets/studio001-og-1280x640.png?v=2" alt="Studio 001: zero-browser data APIs and MCP servers for AI agents" width="100%" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://studio001.dev/assets/studio001-lockup-dark.svg" />
+      <img src="https://studio001.dev/assets/studio001-lockup-light.svg" alt="Studio 001" width="320" height="64" />
+    </picture>
   </a>
 </p>
 
